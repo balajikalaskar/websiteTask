@@ -1,0 +1,514 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+}
+
+html,
+body {
+  height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  font-family: serif;
+  background-color: white;
+  color: black;
+}
+
+.page1 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+}
+
+.overlay {
+  height: 100%;
+  width: 100%;
+  padding: 3vh 10vh;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 99;
+}
+
+.overlay nav {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  margin-bottom: 3vh;
+}
+
+.overlay nav .logo {
+  min-width: 100px;
+  height: fit-content;
+}
+
+.overlay nav .logo i {
+  font-size: x-large;
+}
+
+.overlay h3 {
+  display: inline-block;
+  font-size: x-large;
+}
+
+.overlay nav .menu {
+  position: absolute;
+  font-weight: 800;
+  font-size: small;
+  left: 40%;
+  transform: translate(-50%);
+  display: flex;
+  gap: 10vh;
+  width: fit-content;
+  height: fit-content;
+  text-decoration: none;
+}
+
+.menu a {
+  color: black;
+  text-decoration: none;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  margin-left: -98px;
+}
+
+.first {
+  transform: rotate(-90deg);
+  width: fit-content;
+  justify-content: center;
+  text-decoration: none;
+  display: flex;
+  gap: 3rem;
+  width: fit-content;
+  height: fit-content;
+}
+
+.first a {
+  text-decoration: none;
+  color: black;
+}
+
+.pointers {
+  height: 50%;
+  width: 60%;
+  background-color: rgba(63, 63, 63, 0.765);
+}
+
+.page1 .bottom {
+  display: flex;
+  width: 100%;
+  position: absolute;
+  bottom: 5%;
+  left: 15%;
+  height: 1rem;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  /* margin-top: 2vh; */
+  padding: 0vh 2vh 0 5vh;
+}
+
+.overlay .main h1 {
+  width: 90%;
+  margin-bottom: 2rem;
+  font-weight: 900;
+  font-size: 5rem;
+}
+
+.overlay .main p {
+  width: 45%;
+  line-height: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.overlay .main button {
+  padding: 0.7rem 2rem;
+  background-color: black;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.social {
+  width: 5%;
+}
+
+.bottommain {
+  margin-left: 7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  height: 100%;
+  width: 80%;
+  font-weight: 900;
+}
+
+.pointers {
+  height: 50%;
+  width: 60%;
+  background-color: rgba(63, 63, 63, 0.765);
+}
+
+.pointer2 {
+  height: 100%;
+  width: 20%;
+  background-color: rgb(0, 0, 0);
+}
+
+.right {
+  position: relative;
+  height: 90%;
+  width: 60%;
+  background-image: url(assests/cactus-flower-pot-houseplant-plant.jpg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  display: flex;
+  justify-self: flex-end;
+  background-color: #f5f4f2;
+}
+
+.right i {
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  font-size: xx-large;
+  transform: translate(-50%, -5%);
+}
+
+.page2 {
+  height: 100%;
+  width: 100%;
+  padding-top: 11vh;
+  position: relative;
+}
+
+.page2 img {
+  height: 62vh;
+}
+
+.containpage2 {
+  height: 50vh;
+  width: 90vh;
+  padding: 10vh;
+  position: absolute;
+  top: 18%;
+  left: 44%;
+  background-color: rgb(255, 255, 255);
+}
+
+.containpage2 h2 {
+  padding-bottom: 3vh;
+}
+
+.containpage2 p {
+  font-size: 1.6vh;
+  width: 70%;
+  padding-bottom: 2vh;
+}
+
+.readmore {
+  display: flex;
+  justify-content: space-between;
+}
+
+.readmore a {
+  text-decoration: none;
+  color: black;
+  font-weight: 900;
+}
+
+.readmore span i {
+  font-size: 3vh;
+}
+
+.page3 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  background-color: white;
+  overflow: hidden;
+}
+
+.contactDetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  width: 100%;
+  padding: 10vh;
+  padding-right: 10vh;
+}
+
+.contactDetails .details {
+  width: 52vh;
+}
+
+.contactDetails .details > p:first-child {
+  font-size: 1.2vh;
+  margin-bottom: 1vh;
+}
+
+.contactDetails .details h1 {
+  font-size: 3vh;
+  line-height: 1.05;
+  margin-bottom: 3vh;
+}
+
+.contactDetails .details h4 {
+  font-size: 2vh;
+  margin-bottom: 0.8vh;
+}
+
+.contactDetails .details p {
+  font-size: 1.7vh;
+  line-height: 1.6;
+  margin-bottom: 3vh;
+}
+
+.contactDetails button {
+  width: 22vh;
+  height: 9vh;
+  border: 1px solid white;
+  background-color: black;
+  color: white;
+  font-size: 1.6vh;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.page3 .right {
+  background-image: url(https://plus.unsplash.com/premium_photo-1681487798758-04787a334670?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  background-repeat: no-repeat;
+}
+
+.page4 {
+  background-image: url(https://i1.pickpik.com/photos/339/511/699/flower-bloom-pink-stem-preview.jpg);
+  height: 80%;
+  width: 100%;
+  background-position: 60%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+  margin-top: 10vh;
+}
+
+/* .page4 img {
+  width: 69vw;
+  height: 78vh;
+  position: absolute;
+  top: 13vh;
+  right: 25vh;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+} */
+
+.page4 .details {
+  width: 56vh;
+  min-height: 40vh;
+  position: absolute;
+  top: vh;
+  left: 27vh;
+  z-index: 2;
+  padding: 10vh 10vh 5vh 5vh;
+  background-color: white;
+}
+
+.page4 .details h1 {
+  width: 44vh;
+  margin-bottom: 2vh;
+  font-size: 2.3vh;
+  line-height: 1.05;
+}
+
+.page4 .details p {
+  width: 40vh;
+  margin-bottom: 2vh;
+  font-size: 1.4vh;
+  line-height: 1.25;
+}
+
+.page4 .details a {
+  color: black;
+  font-size: 1.5vh;
+  font-weight: 900;
+}
+
+.page4 button {
+  width: 17vh;
+  height: 9vh;
+  position: absolute;
+  right: 35vh;
+  bottom: 0vh;
+  z-index: 3;
+  border: none;
+  background-color: white;
+  color: black;
+  font-size: 1.8vh;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.page4 button i {
+  color: #1e75bd;
+  font-size: 2vh;
+  vertical-align: middle;
+}
+
+.page5 {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  padding: 68px 84px 40px;
+}
+
+.page5-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 46px;
+  width: 100%;
+}
+
+.page5-image {
+  flex: 0 0 470px;
+  max-width: 470px;
+}
+
+.page5-image img {
+  display: block;
+  width: 100%;
+  height: 678px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.page5-content {
+  flex: 1;
+  padding-top: 2px;
+}
+
+.page5-content h1 {
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.page5-columns {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  gap: 42px;
+}
+
+.page5-column p {
+  font-size: 15px;
+  line-height: 1.18;
+  margin-bottom: 18px;
+}
+
+.page5-column p:last-child {
+  margin-bottom: 0;
+}
+
+.site-footer {
+  min-height: 60vh;
+  width: 100%;
+  background: #000000;
+  color: #f4f0ea;
+  padding: 104px 86px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.site-footer-inner {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr;
+  gap: 72px;
+  align-items: start;
+}
+
+.footer-block h2 {
+  font-size: 22px;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.newsletter-form {
+  display: flex;
+  width: 100%;
+  max-width: 410px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  height: 30px;
+  border: 1px solid #8a8a8a;
+  background: #050505;
+  color: #f4f0ea;
+  padding: 0 12px;
+  outline: none;
+}
+
+.newsletter-form button {
+  width: 156px;
+  height: 30px;
+  border: 1px solid #d7d7d7;
+  background: #ffffff;
+  color: #222222;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-top: 3px;
+}
+
+.footer-links a {
+  color: #f4f0ea;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  width: fit-content;
+}
+
+.site-footer-copy {
+  margin-top: auto;
+  color: #f4f0ea;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 1200px) {
+  .site-footer {
+    padding: 72px 40px 36px;
+  }
+
+  .site-footer-inner {
+    gap: 44px;
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer-copy {
+    margin-top: 56px;
+  }
+}

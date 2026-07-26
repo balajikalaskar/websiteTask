@@ -1,0 +1,424 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+  /* background-color: #333; */
+  color: black;
+}
+
+nav {
+  display: flex;
+  padding: 5vh 8vh 8vh 8vh;
+  justify-content: space-between;
+  /* margin-bottom: 5vh; */
+}
+
+.logo {
+  font-size: 2vh;
+}
+
+menu {
+  display: flex;
+  gap: 3vh;
+}
+
+menu a {
+  text-decoration-line: none;
+  color: rgb(161, 161, 161);
+  font-size: clamp(1rem, 1.2vh + 1rem, 1rem);
+}
+
+nav img {
+  height: 3vh;
+  width: 3vh;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.page1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.text {
+  height: 10dvh;
+  width: 68%;
+  /* margin-bottom: 1vh; */
+}
+
+.text h1 {
+  margin-bottom: 1vh;
+}
+
+.text p {
+  font-size: clamp(0.1rem, 2vh, 2.5rem);
+}
+
+main {
+  height: 70dvh;
+  width: 70%;
+  color: rgb(254, 255, 249);
+  display: grid;
+  grid-template-areas:
+    "img1 img1 img2 img3"
+    "img4 img5 img6 img6";
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.img1 {
+  grid-area: img1;
+  padding: 1vh;
+  position: relative;
+}
+
+.img1 img {
+  height: 35vh;
+  width: 100%;
+  border-radius: 2vh;
+  object-fit: cover;
+}
+
+.img1 p {
+  top: 6%;
+  left: 3%;
+  font-size: 1.8vh;
+  position: absolute;
+}
+
+.img1 h2 {
+  top: 10%;
+  left: 3%;
+  margin-top: 0.5vh;
+  font-size: clamp(1rem, 0.5rem + 1.5vw, 1.3rem);
+  position: absolute;
+}
+
+.img1 .price {
+  top: 45%;
+  font-size: 1.4vh;
+  left: 3%;
+  position: absolute;
+  background-color: aliceblue;
+  color: #a52a2a;
+  font-weight: 800;
+  padding: 1vh;
+  border-radius: 0.9vh;
+}
+
+.img2 {
+  grid-area: img2;
+  padding: 1vh;
+  position: relative;
+}
+.img2 img {
+  height: 35vh;
+
+  width: 100%;
+  border-radius: 2vh;
+  object-fit: cover;
+}
+
+.img2 p {
+  top: 6%;
+  left: 5%;
+  font-size: 1.8vh;
+  position: absolute;
+}
+
+.img2 h2 {
+  top: 10%;
+  left: 5%;
+  margin-top: 0.5vh;
+  font-size: clamp(1rem, 0.5rem + 1.5vw, 1.3rem);
+  position: absolute;
+}
+
+.img2 .price {
+  top: 45%;
+  font-size: 1.4vh;
+  left: 5%;
+  position: absolute;
+  background-color: aliceblue;
+  color: #63926c;
+  font-weight: 800;
+  padding: 1vh;
+  border-radius: 0.9vh;
+}
+.img3 {
+  grid-area: img3;
+  padding: 1vh;
+  position: relative;
+}
+
+.img3 img {
+  height: 35vh;
+  width: 100%;
+  border-radius: 2vh;
+  object-fit: cover;
+}
+.img3 p {
+  top: 6%;
+  left: 5%;
+  font-size: 1.8vh;
+  position: absolute;
+}
+
+.img3 h2 {
+  top: 10%;
+  left: 5%;
+  margin-top: 0.5vh;
+  font-size: clamp(1rem, 0.5rem + 1.5vw, 1.3rem);
+
+  position: absolute;
+}
+
+.img3 .price {
+  top: 45%;
+  font-size: 1.4vh;
+  left: 5%;
+  position: absolute;
+  background-color: aliceblue;
+  color: #008b90;
+  font-weight: 800;
+  padding: 1vh;
+  border-radius: 0.9vh;
+}
+.img4 {
+  grid-area: img4;
+  padding: 1vh;
+  position: relative;
+}
+
+.img4 img {
+  height: 35vh;
+
+  width: 100%;
+  border-radius: 2vh;
+  object-fit: cover;
+}
+
+.img4 p {
+  top: 6%;
+  left: 5%;
+  font-size: 1.8vh;
+  position: absolute;
+}
+
+.img4 h2 {
+  top: 10%;
+  left: 5%;
+  margin-top: 0.5vh;
+  font-size: clamp(1rem, 0.5rem + 1.5vw, 1.3rem);
+
+  position: absolute;
+}
+
+.img4 .price {
+  top: 45%;
+  font-size: 1.4vh;
+  left: 5%;
+  position: absolute;
+  background-color: aliceblue;
+  color: #b96613;
+  font-weight: 800;
+  padding: 1vh;
+  border-radius: 0.9vh;
+}
+
+.img5 {
+  grid-area: img5;
+  padding: 1vh;
+  position: relative;
+}
+
+.img5 img {
+  height: 35vh;
+
+  width: 100%;
+  border-radius: 2vh;
+  object-fit: cover;
+}
+
+.img5 p {
+  top: 6%;
+  left: 5%;
+  font-size: 1.8vh;
+  position: absolute;
+}
+
+.img5 h2 {
+  top: 10%;
+  left: 5%;
+  margin-top: 0.5vh;
+  font-size: clamp(1rem, 0.5rem + 1.5vw, 1.3rem);
+
+  position: absolute;
+}
+
+.img5 .price {
+  top: 45%;
+  font-size: 1.4vh;
+  left: 5%;
+  position: absolute;
+  background-color: aliceblue;
+  color: #a54f2a;
+  font-weight: 800;
+  padding: 1vh;
+  border-radius: 0.9vh;
+}
+
+.img6 {
+  grid-area: img6;
+  padding: 1vh;
+  position: relative;
+}
+
+.img6 img {
+  height: 35vh;
+  width: 100%;
+  border-radius: 2vh;
+  object-fit: cover;
+}
+
+.img6 p {
+  top: 6%;
+  left: 3%;
+  font-size: 1.8vh;
+  position: absolute;
+}
+
+.img6 h2 {
+  top: 10%;
+  left: 3%;
+  margin-top: 0.5vh;
+  font-size: clamp(1rem, 0.5rem + 1.5vw, 1.3rem);
+
+  position: absolute;
+}
+
+.img6 .price {
+  top: 45%;
+  font-size: 1.4vh;
+  left: 3%;
+  position: absolute;
+  background-color: aliceblue;
+  color: #00008b;
+  font-weight: 800;
+  padding: 1vh;
+  border-radius: 0.9vh;
+}
+
+@media (max-width: 900px) {
+  main {
+    /* height: 50dvh; */
+    width: 70%;
+    grid-template-areas:
+      "img1 img1"
+      "img2 img3"
+      "img4 img5 "
+      "img6 img6";
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+
+  nav {
+    /* display: flex; */
+    padding: 2vh 4vh 4vh 4vh;
+    /* justify-content: space-between; */
+    /* margin-bottom: 5vh; */
+  }
+
+  menu {
+    display: none;
+  }
+
+  .text p br {
+    display: none;
+  }
+
+  .img1 img {
+    height: 25vh;
+  }
+  .img2 img {
+    height: 25vh;
+  }
+  .img3 img {
+    height: 25vh;
+  }
+  .img4 img {
+    height: 25vh;
+  }
+  .img5 img {
+    height: 25vh;
+  }
+  .img6 img {
+    height: 25vh;
+  }
+}
+
+@media (max-width: 500px) {
+  main {
+    /* height: 50dvh; */
+    width: 70%;
+    grid-template-areas:
+      "img1"
+      "img2"
+      "img3"
+      "img4"
+      "img5"
+      "img6";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 1fr);
+  }
+
+  nav {
+    /* display: flex; */
+    padding: 2vh 4vh 4vh 4vh;
+    /* justify-content: space-between; */
+    /* margin-bottom: 5vh; */
+  }
+
+  menu {
+    display: none;
+  }
+
+  .text p br {
+    display: none;
+  }
+
+  .img1 img {
+    height: 25vh;
+  }
+  .img2 img {
+    height: 25vh;
+  }
+  .img3 img {
+    height: 25vh;
+  }
+  .img4 img {
+    height: 25vh;
+  }
+  .img5 img {
+    height: 25vh;
+  }
+  .img6 img {
+    height: 25vh;
+  }
+
+  .img1 :is(p, h2) , .img6 :is(p , h2){
+    left: 6%
+  }
+  .text{
+    margin-bottom: 60px;
+  }
+}
